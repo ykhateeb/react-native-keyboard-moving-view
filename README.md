@@ -1,3 +1,5 @@
+
+
 # React Native keyboard Moving View
 
 [![npm](https://img.shields.io/npm/v/react-native-keyboard-moving-view)](https://www.npmjs.com/package/react-native-keyboard-moving-view)
@@ -85,3 +87,5 @@ Note: if you are using `SafeAreaView` component make sure to wrap it around the 
 | `onKeyboardWillHide` | `() => void`            | `null`  | Called when the keyboard is about to be hidden                                                                     |
 | `onKeyboardDidShow`  | `() => void`            | `null`  | Called when the keyboard is shown                                                                                  |
 | `onKeyboardDidHide`  | `() => void`            | `null`  | Called when the keyboard is hidden                                                                                 |
+
+`KeyboardMovingView` also accepts standard React Native `View` props, such as `style`.
